@@ -1,0 +1,98 @@
+/* Modern Login Card - SipakarAyam (Preserves .ayaem animation) */
+.sp-login-stage {
+  padding: 24px 12px 44px;
+}
+
+.formku {
+  position: relative;
+  z-index: 1;
+  background: #ffffff;
+  max-width: 360px;
+  margin: 0 auto 24px;
+  padding: 32px 30px 28px;
+  border-radius: 20px;
+  border: 1px solid #e2ece9;
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.09);
+  text-align: center;
+}
+
+.formku .info h4 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #0b4f4a;
+  margin: 0 0 6px;
+}
+
+.formku .info p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0 0 22px;
+}
+
+.formku .info h4 i {
+  color: #0f766e;
+  margin-right: 6px;
+}
+
+.formku input[type="text"],
+.formku input[type="password"] {
+  outline: 0;
+  background: #f8fbfa;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  margin: 0 0 14px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: #1e293b;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.formku input[type="text"]:focus,
+.formku input[type="password"]:focus {
+  background: #ffffff;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+
+.formku input[type="submit"],
+.formku #submitku {
+  outline: 0;
+  background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+  width: 100%;
+  border: 0;
+  border-bottom: 3px solid #0b4f4a;
+  padding: 13px 16px;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(15, 118, 110, 0.26);
+  transition: all 0.2s ease;
+}
+
+.formku input[type="submit"]:hover,
+.formku #submitku:hover {
+  background: linear-gradient(135deg, #0b534d 0%, #0f766e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(15, 118, 110, 0.34);
+}
+
+.formku .message {
+  margin: 18px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.formku .message a {
+  color: #0f766e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.formku .message a:hover {
+  text-decoration: underline;
+}
